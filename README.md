@@ -34,6 +34,7 @@ The model is trained using a labeled image dataset and evaluated on separate tra
 ## Dataset
 
 The project uses the [Deepfake vs Real 20K dataset](https://www.kaggle.com/datasets/prithivsakthiur/deepfake-vs-real-20k), downloaded through KaggleHub.
+<img width="1304" height="752" alt="image" src="https://github.com/user-attachments/assets/20de71ed-53f4-48e2-8913-0b7725675bd2" />
 
 The dataset contains two classification categories:
 
@@ -114,6 +115,9 @@ Beyond measuring classification accuracy, the project includes several visualiza
 Gradient weighted Class Activation Mapping, Grad CAM creates heatmaps highlighting image areas that contribute to a model's predicted class.
 
 The project uses gradients and feature maps from the final ResNet-101 convolutional block to generate these visualizations.
+<img width="719" height="2190" alt="correct_test_results_gradcam" src="https://github.com/user-attachments/assets/9e8b3f75-97ff-4112-9a44-30d61160d26f" />
+
+
 
 ### 2. Misclassification Analysis
 
@@ -122,9 +126,9 @@ The notebook identifies incorrectly classified test images and displays:
 - Actual classification.
 - Predicted classification.
 - Prediction confidence.
-
 This provides a way to investigate mistakes rather than relying exclusively on overall accuracy.
 
+<img width="973" height="698" alt="incorrect_test_results_gradcam" src="https://github.com/user-attachments/assets/2190c403-ff24-40ed-b946-6257bc45ae1e" />
 ### 3. Confusion Matrix
 
 A confusion matrix summarizes correct and incorrect classifications across the two categories.
@@ -134,14 +138,14 @@ It helps examine how frequently real images are classified as deepfakes and how 
 ### 4. Principal Component Analysis (PCA)
 
 PCA is used to reduce extracted image features into two dimensions.
-
 The resulting scatter plot provides a visual representation of how the model's learned feature representations separate the two image categories.
+<img width="614" height="528" alt="2D PCA" src="https://github.com/user-attachments/assets/f90fc3b8-82f0-4d8e-ab5a-b78d528e738f" />
 
 ### 5. Convolutional Feature Maps
 
 The project visualizes intermediate feature maps from the first ResNet-101 residual block.
-
 These visualizations provide insight into the intermediate representations produced by the convolutional layers.
+<img width="1564" height="788" alt="ResNet 101 Internal Convolutional Feature Map, Layer 1" src="https://github.com/user-attachments/assets/ae8334a9-f412-43f2-9a78-33ace8ca3f0d" />
 
 ### 6. Custom Image Prediction
 
